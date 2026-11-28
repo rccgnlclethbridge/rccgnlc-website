@@ -14,8 +14,10 @@ interface BuildContextValue {
   setBuild: (next: SiteBuildId) => void;
 }
 
+const DEFAULT_BUILD: SiteBuildId = "transformation";
+
 const BuildContext = createContext<BuildContextValue>({
-  build: "current",
+  build: DEFAULT_BUILD,
   setBuild: () => {},
 });
 
@@ -25,6 +27,7 @@ const PREVIEW_SESSION_KEY = "nlc-preview-ui";
 const PARAM_MAP: Record<string, SiteBuildId> = {
   "0": "current",
   current: "current",
+  classic: "current",
   "1": "transformation",
   transformation: "transformation",
   tc: "transformation",
@@ -35,8 +38,8 @@ const PARAM_MAP: Record<string, SiteBuildId> = {
   modern: "modern",
 };
 
-const BUILD_TO_PARAM: Record<SiteBuildId, string | null> = {
-  current: null,
+const BUILD_TO_PARAM: Record<SiteBuildId, string> = {
+  current: "0",
   transformation: "1",
   elevation: "2",
   modern: "3",
@@ -47,14 +50,14 @@ const BUILD_OPTIONS: {
   desktopLabel: string;
   mobileLabel: string;
 }[] = [
-  { id: "current", desktopLabel: "Current", mobileLabel: "Curr" },
   {
     id: "transformation",
-    desktopLabel: "1 · Transformation",
-    mobileLabel: "1 · TC",
+    desktopLabel: "Transformation (Live)",
+    mobileLabel: "TC (Live)",
   },
-  { id: "elevation", desktopLabel: "2 · Elevation", mobileLabel: "2 · Elev" },
-  { id: "modern", desktopLabel: "3 · Modern", mobileLabel: "3 · Mod" },
+  { id: "current", desktopLabel: "Classic", mobileLabel: "Classic" },
+  { id: "elevation", desktopLabel: "Elevation", mobileLabel: "Elev" },
+  { id: "modern", desktopLabel: "Modern", mobileLabel: "Mod" },
 ];
 
 export function useSiteBuild() {
@@ -62,9 +65,9 @@ export function useSiteBuild() {
 }
 
 /**
- * Provides private preview switching across the 4 site builds ("current" plus Transformation,
- * Elevation, and Modern styles). Hidden from regular public visitors unless unlocked via
- * ?preview=1 or ?build=1|2|3 (persisted in sessionStorage for the active tab).
+ * Sets Transformation as the live default website layout while keeping private
+ * preview switching across all 4 builds available behind ?preview=1 or ?build=0|1|2|3
+ * (persisted in sessionStorage for the active tab and hidden from regular public visitors).
  */
 export function BuildPreviewProvider({
   children,
@@ -72,7 +75,7 @@ export function BuildPreviewProvider({
   children: React.ReactNode;
 }) {
   const pathname = usePathname();
-  const [build, setBuildState] = useState<SiteBuildId>("current");
+  const [build, setBuildState] = useState<SiteBuildId>(DEFAULT_BUILD);
   const [previewUnlocked, setPreviewUnlocked] = useState(false);
 
   useEffect(() => {
@@ -87,7 +90,7 @@ export function BuildPreviewProvider({
       const sessionUnlocked =
         window.sessionStorage.getItem(PREVIEW_SESSION_KEY) === "1";
 
-      let initial: SiteBuildId = "current";
+      let initial: SiteBuildId = DEFAULT_BUILD;
 
       if (hasPreviewUnlock || sessionUnlocked) {
         window.sessionStorage.setItem(PREVIEW_SESSION_KEY, "1");
@@ -123,15 +126,7 @@ export function BuildPreviewProvider({
       window.localStorage.setItem(STORAGE_KEY, next);
 
       const url = new URL(window.location.href);
-      const paramValue = BUILD_TO_PARAM[next];
-      if (paramValue) {
-        url.searchParams.set("build", paramValue);
-      } else {
-        url.searchParams.delete("build");
-        if (!url.searchParams.has("preview")) {
-          url.searchParams.set("preview", "1");
-        }
-      }
+      url.searchParams.set("build", BUILD_TO_PARAM[next]);
       window.history.replaceState(
         null,
         "",
@@ -144,9 +139,9 @@ export function BuildPreviewProvider({
 
   const exitPreview = () => {
     setPreviewUnlocked(false);
-    setBuildState("current");
+    setBuildState(DEFAULT_BUILD);
     try {
-      document.documentElement.dataset.build = "current";
+      document.documentElement.dataset.build = DEFAULT_BUILD;
       window.sessionStorage.removeItem(PREVIEW_SESSION_KEY);
       window.sessionStorage.removeItem(STORAGE_KEY);
       window.localStorage.removeItem(STORAGE_KEY);

@@ -7,19 +7,19 @@ import TransformationHomeBuild from "@/components/builds/TransformationHomeBuild
 import ElevationHomeBuild from "@/components/builds/ElevationHomeBuild";
 import ModernHomeBuild from "@/components/builds/ModernHomeBuild";
 
-/** Switches homepage layout based on the active preview build toggle. */
+/** Switches homepage layout based on the active build (Transformation is live default). */
 export default function HomeBuildRenderer() {
   const { build } = useSiteBuild();
 
   switch (build) {
-    case "transformation":
-      return <TransformationHomeBuild />;
+    case "current":
+      return <CurrentHomeBuild />;
     case "elevation":
       return <ElevationHomeBuild />;
     case "modern":
       return <ModernHomeBuild />;
-    case "current":
+    case "transformation":
     default:
-      return <CurrentHomeBuild />;
+      return <TransformationHomeBuild />;
   }
 }
