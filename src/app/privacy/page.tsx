@@ -8,6 +8,27 @@ export const metadata: Metadata = {
   title: `PRIVACY POLICY – ${churchInfo.name}`,
   description:
     "Privacy Policy for The Redeemed Christian Church of God-New Life Chapel, Lethbridge (CRA #768310716RR0001) in alignment with Alberta PIPA and Canadian PIPEDA standards.",
+  openGraph: {
+    title: `Privacy Policy | ${churchInfo.shortName} Lethbridge`,
+    description:
+      "Privacy Policy and donor protection standards for RCCG New Life Chapel Lethbridge.",
+    url: "https://rccgnlc.ca/privacy",
+    images: [
+      {
+        url: "/images/hero-mission.jpg",
+        width: 1200,
+        height: 675,
+        alt: "RCCG New Life Chapel Lethbridge Privacy Policy",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `Privacy Policy | ${churchInfo.shortName} Lethbridge`,
+    description:
+      "Privacy and data protection policy for RCCG New Life Chapel Lethbridge.",
+    images: ["/images/hero-mission.jpg"],
+  },
 };
 
 export default function PrivacyPolicyPage() {

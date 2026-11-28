@@ -55,9 +55,9 @@ export default function CommunityOutreachPage() {
     <div className="w-full">
       <PageHero
         title="Food Pantry & Community Outreach"
-        backgroundImage="/images/hero-outreach.jpg"
-        overlayOpacity={0.82}
-        backgroundPosition="center 20%"
+        backgroundImage="/images/food-pantry-cover.jpg"
+        overlayOpacity={0.78}
+        backgroundPosition="center center"
       />
 
       <section className="w-full py-[56px] bg-white">
@@ -67,9 +67,9 @@ export default function CommunityOutreachPage() {
             {/* Left Image */}
             <div className="flex justify-center">
               <img
-                src="/images/community-outreach.png"
-                alt="Food Pantry & Community Outreach at RCCG New Life Chapel Lethbridge"
-                className="w-[90%] border-[20px] border-white shadow-sm object-cover"
+                src="/images/hero-mission.jpg"
+                alt="RCCG New Life Chapel Lethbridge congregation worshipping together"
+                className="w-full max-w-[500px] rounded-xl shadow-md object-cover aspect-[4/3]"
               />
             </div>
 

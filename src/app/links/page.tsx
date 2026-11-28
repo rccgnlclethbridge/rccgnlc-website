@@ -15,9 +15,9 @@ export const metadata: Metadata = {
     siteName: "RCCG New Life Chapel",
     images: [
       {
-        url: "/images/hero-home.jpg",
+        url: "/images/hero-mission.jpg",
         width: 1200,
-        height: 630,
+        height: 675,
         alt: "RCCG New Life Chapel Lethbridge Quick Links",
       },
     ],
@@ -26,7 +26,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "RCCG New Life Chapel Lethbridge · Quick Links",
     description: "Official link-in-bio for RCCG New Life Chapel Lethbridge.",
-    images: ["/images/hero-home.jpg"],
+    images: ["/images/hero-mission.jpg"],
   },
 };
 

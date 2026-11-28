@@ -33,9 +33,9 @@ export default function CurrentHomeBuild() {
             <div className="lg:col-span-6 relative">
               <div className="relative rounded-3xl overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.12)] aspect-[4/3]">
                 <img
-                  src="/images/gallery-01.jpg"
+                  src="/images/hero-mission.jpg"
                   alt="Worship and Fellowship at RCCG New Life Chapel Lethbridge"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-[center_25%]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
                 <div className="absolute bottom-5 left-5 right-5 text-white">
@@ -116,7 +116,7 @@ export default function CurrentHomeBuild() {
             {/* Card 1: Youth & Young Adults -> The Hilltop Church */}
             <div className="group relative rounded-3xl overflow-hidden min-h-[420px] sm:min-h-[460px] flex flex-col justify-end p-7 sm:p-10 border border-white/10 shadow-2xl">
               <img
-                src="/images/youth-main.jpg"
+                src="/images/hilltop-youth-cover.jpg"
                 alt="The Hilltop Church - Youth & Young Adults"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
@@ -157,7 +157,7 @@ export default function CurrentHomeBuild() {
             {/* Card 2: Community Outreach, Food Pantry & Christian Counselling */}
             <div className="group relative rounded-3xl overflow-hidden min-h-[420px] sm:min-h-[460px] flex flex-col justify-end p-7 sm:p-10 border border-white/10 shadow-2xl">
               <img
-                src="/images/gallery-04.jpg"
+                src="/images/food-pantry-cover.jpg"
                 alt="Food Pantry, Community Outreach & Counselling"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />

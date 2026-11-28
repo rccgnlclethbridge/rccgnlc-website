@@ -6,6 +6,29 @@ import { churchInfo } from "@/data/churchData";
 
 export const metadata: Metadata = {
   title: `ABOUT – ${churchInfo.name}`,
+  description:
+    "Learn about RCCG New Life Chapel Lethbridge — a registered Canadian charity parish of The Redeemed Christian Church of God welcoming families and students in Lethbridge, AB.",
+  openGraph: {
+    title: `About Our Parish | ${churchInfo.shortName} Lethbridge`,
+    description:
+      "Open arms, an open Bible, and a warm family in Lethbridge, Alberta (CRA #768310716RR0001).",
+    url: "https://rccgnlc.ca/about",
+    images: [
+      {
+        url: "/images/hero-mission.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Congregation worshipping at RCCG New Life Chapel Lethbridge",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `About Our Parish | ${churchInfo.shortName} Lethbridge`,
+    description:
+      "Open arms, an open Bible, and a warm family in Lethbridge, Alberta.",
+    images: ["/images/hero-mission.jpg"],
+  },
 };
 
 export default function AboutPage() {
@@ -128,11 +151,18 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 md:grid-cols-12 gap-10 items-center">
             <div className="md:col-span-5">
               <div className="relative rounded-lg overflow-hidden shadow-md border-4 border-white">
-                <img
-                  src="/images/gallery-01.jpg"
-                  alt="Pastoral Leadership at RCCG New Life Chapel Lethbridge"
-                  className="w-full h-[360px] object-cover"
-                />
+                <div className="grid grid-cols-2 gap-0.5 bg-white">
+                  <img
+                    src="/images/hero-home.jpg"
+                    alt="Pastor Lawal ministering at RCCG New Life Chapel Lethbridge"
+                    className="w-full h-[340px] object-cover object-top"
+                  />
+                  <img
+                    src="/images/hero-about.jpg"
+                    alt="Pastor (Mrs.) Abiola Lawal ministering at RCCG New Life Chapel Lethbridge"
+                    className="w-full h-[340px] object-cover object-top"
+                  />
+                </div>
                 <div className="bg-[#2A2A2A] text-white p-4">
                   <p className="text-[16px] font-semibold">
                     Pastor Lawal &amp; Pastor (Mrs.) Abiola Lawal

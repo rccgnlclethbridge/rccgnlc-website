@@ -5,6 +5,29 @@ import { churchInfo } from "@/data/churchData";
 
 export const metadata: Metadata = {
   title: `STATEMENT OF FAITH – ${churchInfo.name}`,
+  description:
+    "Core biblical beliefs and doctrinal statement of faith at RCCG New Life Chapel Lethbridge.",
+  openGraph: {
+    title: `Statement of Faith | ${churchInfo.shortName} Lethbridge`,
+    description:
+      "Our biblical foundation and statement of faith at RCCG New Life Chapel Lethbridge.",
+    url: "https://rccgnlc.ca/statement-of-faith",
+    images: [
+      {
+        url: "/images/hero-faith.png",
+        width: 1200,
+        height: 675,
+        alt: "Prayer and faith at RCCG New Life Chapel Lethbridge",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `Statement of Faith | ${churchInfo.shortName} Lethbridge`,
+    description:
+      "Core biblical beliefs at RCCG New Life Chapel Lethbridge.",
+    images: ["/images/hero-faith.png"],
+  },
 };
 
 export default function StatementOfFaithPage() {

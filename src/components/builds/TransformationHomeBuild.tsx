@@ -180,9 +180,9 @@ export default function TransformationHomeBuild() {
             <div className="lg:col-span-6">
               <div className="relative rounded-3xl overflow-hidden shadow-[0_24px_60px_rgba(0,0,0,0.16)] aspect-[4/3]">
                 <img
-                  src="/images/gallery-01.jpg"
+                  src="/images/hero-mission.jpg"
                   alt="RCCG New Life Chapel Community"
-                  className="w-full h-full object-cover"
+                  className="w-full h-full object-cover object-[center_25%]"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent" />
                 <div className="absolute bottom-6 left-6 right-6 text-white">
@@ -223,7 +223,7 @@ export default function TransformationHomeBuild() {
             {/* Large Hero Ministry Card (6 cols) */}
             <div className="lg:col-span-6 group relative rounded-3xl overflow-hidden min-h-[420px] flex flex-col justify-end p-8 border border-white/10">
               <img
-                src="/images/youth-main.jpg"
+                src="/images/hilltop-youth-cover.jpg"
                 alt="The Hilltop Church - Youth & Students"
                 className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
               />
@@ -262,7 +262,7 @@ export default function TransformationHomeBuild() {
             <div className="lg:col-span-6 flex flex-col gap-6">
               <div className="flex-1 group relative rounded-3xl overflow-hidden min-h-[200px] flex flex-col justify-end p-7 border border-white/10">
                 <img
-                  src="/images/gallery-04.jpg"
+                  src="/images/food-pantry-cover.jpg"
                   alt="Weekly Food Pantry & City Care"
                   className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
                 />

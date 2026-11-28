@@ -5,6 +5,29 @@ import { churchInfo } from "@/data/churchData";
 
 export const metadata: Metadata = {
   title: `OUR MISSION – ${churchInfo.name}`,
+  description:
+    "Our mission and vision at RCCG New Life Chapel Lethbridge — leading people by grace through faith to Jesus Christ and equipping believers.",
+  openGraph: {
+    title: `Our Mission & Vision | ${churchInfo.shortName} Lethbridge`,
+    description:
+      "To preach the gospel of Jesus Christ, make heaven our goal, and impact Southern Alberta with Christ-like love.",
+    url: "https://rccgnlc.ca/our-mission",
+    images: [
+      {
+        url: "/images/hero-mission.jpg",
+        width: 1200,
+        height: 675,
+        alt: "Congregation in worship at RCCG New Life Chapel Lethbridge",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `Our Mission & Vision | ${churchInfo.shortName} Lethbridge`,
+    description:
+      "Our mission and vision at RCCG New Life Chapel Lethbridge.",
+    images: ["/images/hero-mission.jpg"],
+  },
 };
 
 export default function OurMissionPage() {

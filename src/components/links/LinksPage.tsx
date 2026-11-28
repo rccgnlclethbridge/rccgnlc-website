@@ -146,7 +146,7 @@ export function LinksPage() {
       {/* Background sanctuary image with dark green & obsidian overlay */}
       <div className="fixed inset-0 z-0 pointer-events-none">
         <Image
-          src="/images/hero-home.jpg"
+          src="/images/hero-mission.jpg"
           alt=""
           fill
           priority

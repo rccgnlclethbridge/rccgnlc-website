@@ -6,6 +6,29 @@ import { churchInfo, churchEventsList } from "@/data/churchData";
 
 export const metadata: Metadata = {
   title: `NEWS & EVENTS – ${churchInfo.name}`,
+  description:
+    "Explore Sunday Worship (9:30 AM), Wednesday Digging Deep Bible Study (7:00 PM), Monthly Holy Communion, and Hilltop Youth gatherings in Lethbridge.",
+  openGraph: {
+    title: `News & Events | ${churchInfo.shortName} Lethbridge`,
+    description:
+      "Weekly worship gatherings, mid-week Bible study, and upcoming fellowship events at RCCG New Life Chapel Lethbridge.",
+    url: "https://rccgnlc.ca/news-events",
+    images: [
+      {
+        url: "/images/hero-mission.jpg",
+        width: 1200,
+        height: 675,
+        alt: "Worship gatherings at RCCG New Life Chapel Lethbridge",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: `News & Events | ${churchInfo.shortName} Lethbridge`,
+    description:
+      "Weekly services, Bible study, and community events at RCCG New Life Chapel Lethbridge.",
+    images: ["/images/hero-mission.jpg"],
+  },
 };
 
 export default function NewsEventsPage() {
@@ -13,7 +36,8 @@ export default function NewsEventsPage() {
     <div className="w-full">
       <PageHero
         title="News & Events"
-        backgroundImage="/images/gallery-05.jpg"
+        backgroundImage="/images/hero-mission.jpg"
+        backgroundPosition="center 25%"
         overlayOpacity={0.78}
       />
 

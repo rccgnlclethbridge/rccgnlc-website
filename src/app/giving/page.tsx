@@ -38,8 +38,8 @@ export default function GivingPage() {
     <div className="w-full">
       <PageHero
         title="Giving"
-        backgroundImage="/images/hero-giving.jpeg"
-        overlayOpacity={0.81}
+        backgroundImage="/images/giving-cover.jpg"
+        overlayOpacity={0.78}
       />
 
       {/* Section 1: Why We Give + Image */}
@@ -79,9 +79,9 @@ export default function GivingPage() {
             {/* Right Column: Image */}
             <div className="flex justify-center">
               <img
-                src="/images/giving-main.jpg"
-                alt="Giving at RCCG New Life Chapel"
-                className="w-full max-w-[460px] h-auto rounded-sm shadow-sm object-cover"
+                src="/images/hero-mission.jpg"
+                alt="Worshipping community at RCCG New Life Chapel Lethbridge"
+                className="w-full max-w-[480px] rounded-xl shadow-md object-cover aspect-[4/3]"
               />
             </div>
           </div>

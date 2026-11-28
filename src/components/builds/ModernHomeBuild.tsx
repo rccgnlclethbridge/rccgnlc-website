@@ -175,7 +175,7 @@ export default function ModernHomeBuild() {
             <div className="md:col-span-6 lg:col-span-4 rounded-3xl bg-white border border-[#1C3424]/12 overflow-hidden flex flex-col justify-between shadow-2xs">
               <div className="h-32 relative overflow-hidden bg-[#1C3424]">
                 <img
-                  src="/images/youth-main.jpg"
+                  src="/images/hilltop-youth-cover.jpg"
                   alt="The Hilltop Church - Youth & Young Adults"
                   className="w-full h-full object-cover"
                 />

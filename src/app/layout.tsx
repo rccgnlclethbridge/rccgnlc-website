@@ -67,9 +67,9 @@ export const metadata: Metadata = {
       "A place where people reconcile with God and enjoy life in abundance (John 10:10). Join us every Sunday at 9:30 AM at 234 13 Street North, Lethbridge, Alberta.",
     images: [
       {
-        url: "/images/hero-home.jpg",
+        url: "/images/hero-mission.jpg",
         width: 1200,
-        height: 630,
+        height: 675,
         alt: churchInfo.name,
       },
     ],
@@ -79,7 +79,7 @@ export const metadata: Metadata = {
     title: `${churchInfo.name} – ${churchInfo.tagline}`,
     description:
       "Join RCCG New Life Chapel Lethbridge every Sunday at 9:30 AM at 234 13 Street North, Lethbridge, AB.",
-    images: ["/images/hero-home.jpg"],
+    images: ["/images/hero-mission.jpg"],
   },
 };
 
@@ -99,7 +99,7 @@ export default function RootLayout({
       "Welcome to RCCG New Life Chapel Lethbridge where people reconcile with God and enjoy life in abundance – John 10:10.",
     url: "https://rccgnlc.ca",
     logo: "https://rccgnlc.ca/images/logo.png",
-    image: "https://rccgnlc.ca/images/hero-home.jpg",
+    image: "https://rccgnlc.ca/images/hero-mission.jpg",
     email: churchInfo.contact.email,
     address: {
       "@type": "PostalAddress",

@@ -6,6 +6,29 @@ import { churchInfo } from "@/data/churchData";
 
 export const metadata: Metadata = {
   title: `YOUTH & YOUNG ADULTS (HILLTOP CHURCH) – ${churchInfo.name}`,
+  description:
+    "Discover RCCG The Hilltop Church — our Youth & Young Adults expression in Lethbridge meeting Sundays at 12:00 PM at 234 13 Street North.",
+  openGraph: {
+    title: "Youth & Young Adults — The Hilltop Church | Lethbridge",
+    description:
+      "Sundays at 12:00 PM at 234 13 Street North, Lethbridge. Equipping students and young adults to be heaven-ready and earthly relevant.",
+    url: "https://rccgnlc.ca/youth",
+    images: [
+      {
+        url: "/images/hilltop-youth-cover.jpg",
+        width: 1200,
+        height: 675,
+        alt: "Youth and young adults at The Hilltop Church Lethbridge",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Youth & Young Adults — The Hilltop Church | Lethbridge",
+    description:
+      "Sundays at 12:00 PM at 234 13 Street North, Lethbridge.",
+    images: ["/images/hilltop-youth-cover.jpg"],
+  },
 };
 
 export default function YouthPage() {
@@ -110,9 +133,9 @@ export default function YouthPage() {
             {/* Right Column: Image */}
             <div className="flex justify-center">
               <img
-                src="/images/youth-main.jpg"
+                src="/images/hilltop-youth-cover.jpg"
                 alt="The Hilltop Church Youth & Young Adults"
-                className="w-full max-w-[460px] h-auto rounded-sm shadow-sm object-cover"
+                className="w-full max-w-[480px] rounded-xl shadow-md object-cover aspect-[16/10]"
               />
             </div>
           </div>

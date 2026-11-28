@@ -13,12 +13,19 @@ export const metadata: Metadata = {
     siteName: churchInfo.shortName,
     images: [
       {
-        url: "/images/hero-outreach.jpg",
+        url: "/images/food-pantry-cover.jpg",
         width: 1200,
-        height: 630,
-        alt: "RCCG New Life Chapel Food Pantry and Community Outreach",
+        height: 675,
+        alt: "Weekly Food Pantry grocery boxes at RCCG New Life Chapel Lethbridge",
       },
     ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Food Pantry & Community Outreach | RCCG New Life Chapel Lethbridge",
+    description:
+      "Weekly grocery support, student care, and Christian counselling open to all in Lethbridge, AB.",
+    images: ["/images/food-pantry-cover.jpg"],
   },
 };
 

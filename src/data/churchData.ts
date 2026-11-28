@@ -320,7 +320,7 @@ export const churchEventsList: ChurchEventItem[] = [
     description:
       "Join us every first Sunday of the month for a joyful, spirit-filled Thanksgiving and Celebration Service with uplifting worship, testimonies, and the Word, starting with Sunday School at 9:30 AM.",
     location: "234 13 Street North, Lethbridge",
-    image: "/images/gallery-01.jpg",
+    image: "/images/hero-giving.jpeg",
     ctaLabel: "Need a Sunday Ride?",
     ctaHref: "/rides",
   },
@@ -331,7 +331,7 @@ export const churchEventsList: ChurchEventItem[] = [
     description:
       "Experience vibrant worship, practical biblical teaching, and warm fellowship every Sunday morning, starting with interactive Sunday School at 9:30 AM.",
     location: "In-Person & Live on YouTube",
-    image: "/images/gallery-04.jpg",
+    image: "/images/hero-mission.jpg",
     ctaLabel: "Watch Live / Archive",
     ctaHref: "/sermons",
   },
@@ -364,7 +364,7 @@ export const churchEventsList: ChurchEventItem[] = [
     description:
       "Our dedicated Youth & Young Adults expression in Lethbridge! Equipping young people, students, and young families to be heaven-ready and earthly relevant.",
     location: "234 13 Street North, Lethbridge",
-    image: "/images/youth-main.jpg",
+    image: "/images/hilltop-youth-cover.jpg",
     ctaLabel: "Visit thehilltopch.ca",
     ctaHref: "https://thehilltopch.ca",
     external: true,
@@ -376,7 +376,7 @@ export const churchEventsList: ChurchEventItem[] = [
     description:
       "Connect with students, youth, and young adults across Lethbridge for fervent prayer, worship, hangouts, and Christ-centered community at The Hilltop Church.",
     location: "234 13 Street North, Lethbridge",
-    image: "/images/you18-3.png",
+    image: "/images/hilltop-worship.jpg",
     ctaLabel: "Explore Hilltop Church",
     ctaHref: "https://thehilltopch.ca",
     external: true,

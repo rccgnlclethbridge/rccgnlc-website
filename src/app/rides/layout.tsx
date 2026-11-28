@@ -12,10 +12,10 @@ export const metadata: Metadata = {
     siteName: "RCCG New Life Chapel",
     images: [
       {
-        url: "/images/hero-home.jpg",
+        url: "/images/sunday-rides-cover.jpg",
         width: 1200,
-        height: 630,
-        alt: "RCCG New Life Chapel Sunday Worship & Rides",
+        height: 675,
+        alt: "Friendly volunteer offering Sunday church ride in Lethbridge",
       },
     ],
   },
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
     title: "Sunday Rides | RCCG New Life Chapel Lethbridge",
     description:
       "Book a complimentary Sunday ride to RCCG New Life Chapel in Lethbridge.",
-    images: ["/images/hero-home.jpg"],
+    images: ["/images/sunday-rides-cover.jpg"],
   },
 };
 
