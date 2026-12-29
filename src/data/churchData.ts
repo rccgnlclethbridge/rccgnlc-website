@@ -40,6 +40,7 @@ export const churchInfo = {
     facebook: "https://facebook.com/rccgnlclethbridge.ca",
     instagram: "https://www.instagram.com/rccgnlclethbridge/",
     youtube: "https://www.youtube.com/@rccgnlclethbridge",
+    youtubeLive: "https://www.youtube.com/@rccgnlclethbridge/live",
     youtubeChannelId: "UCoVKz0rDBYintJxZKFPUC-w",
     youtubeChannel: "https://www.youtube.com/channel/UCoVKz0rDBYintJxZKFPUC-w/",
   },
@@ -108,9 +109,46 @@ export interface SermonItem {
   subtitle: string;
   url: string;
   publishedAt?: string;
+  status?: "live" | "upcoming" | "previous";
+  scheduledStartTime?: string;
 }
 
 export const sermonsList: SermonItem[] = [
+  {
+    id: "ckfqwNghGDg",
+    title: "BIBLE STUDY || NOVEMBER 24, 2026",
+    subtitle: "Mid-week Bible Study Service @rccgnlclethbridge",
+    url: "https://www.youtube.com/watch?v=ckfqwNghGDg",
+    status: "previous",
+  },
+  {
+    id: "KTMoVoOan-0",
+    title: "SUNDAY SERVICE || NOVEMBER 22, 2026",
+    subtitle: "Sunday service @rccgnlclethbridge",
+    url: "https://www.youtube.com/watch?v=KTMoVoOan-0",
+    status: "previous",
+  },
+  {
+    id: "oHjE7REl0rs",
+    title: "SUNDAY SERVICE || NOVEMBER 15, 2026",
+    subtitle: "Sunday service @rccgnlclethbridge",
+    url: "https://www.youtube.com/watch?v=oHjE7REl0rs",
+    status: "previous",
+  },
+  {
+    id: "2PsuseohZh0",
+    title: "PRAYER THAT COMMANDS RESULTS || PRAYER CONFERENCE || NOVEMBER 14, 2026",
+    subtitle: "Prayer Conference @rccgnlclethbridge",
+    url: "https://www.youtube.com/watch?v=2PsuseohZh0",
+    status: "previous",
+  },
+  {
+    id: "czzhgwLhADw",
+    title: "SUNDAY SERVICE || NOVEMBER 8, 2026",
+    subtitle: "Sunday service @rccgnlclethbridge",
+    url: "https://www.youtube.com/watch?v=czzhgwLhADw",
+    status: "previous",
+  },
   {
     id: "44Q0xyjAOOM",
     title: "BIBLE STUDY || OCTOBER 21, 2026",
