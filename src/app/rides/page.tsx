@@ -1,9 +1,23 @@
 "use client";
 
-import React, { useEffect } from "react";
+import React, { useEffect, useSyncExternalStore } from "react";
 import { churchInfo } from "@/data/churchData";
 
+/** When the Crossover ride form closes (Alberta stays on UTC-6). The Sunday wording comes back after this. */
+const CROSSOVER_CLOSES = Date.parse("2027-01-01T01:00:00-06:00");
+
+const everyMinute = (onChange: () => void) => {
+  const id = window.setInterval(onChange, 60_000);
+  return () => window.clearInterval(id);
+};
+
 export default function RidesPage() {
+  const crossover = useSyncExternalStore(
+    everyMinute,
+    () => Date.now() < CROSSOVER_CLOSES,
+    () => false,
+  );
+
   useEffect(() => {
     const handleMessage = (event: MessageEvent) => {
       // If the portal triggers a switch to Hilltop, direct immediately to the Hilltop site
@@ -27,7 +41,9 @@ export default function RidesPage() {
             <div className="flex items-center gap-3">
               <span className="w-2.5 h-2.5 rounded-full bg-[#4F7942] animate-pulse shrink-0" />
               <p className="text-[14px] font-bold text-[#141814]">
-                RCCG New Life Chapel Sunday Rides (9:30 AM Service)
+                {crossover
+                  ? "Crossover Rides, tonight 9:30 PM"
+                  : "RCCG New Life Chapel Sunday Rides (9:30 AM Service)"}
               </p>
             </div>
 
@@ -50,7 +66,7 @@ export default function RidesPage() {
             width="100%"
             height="1020"
             allow="clipboard-write"
-            title="Sunday Rides - RCCG New Life Chapel"
+            title={crossover ? "Crossover Rides - RCCG New Life Chapel" : "Sunday Rides - RCCG New Life Chapel"}
             className="block w-full min-h-[850px] h-[1020px] border-0"
           />
         </div>
