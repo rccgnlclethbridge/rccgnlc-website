@@ -130,8 +130,13 @@ export async function GET() {
     const upcoming = parsedSermons
       .filter((s) => s.status === "live" || s.status === "upcoming")
       .sort((a, b) => {
-        if (a.status === b.status) return 0;
-        return a.status === "live" ? -1 : 1;
+        if (a.status !== b.status) return a.status === "live" ? -1 : 1;
+        // Soonest service first; streams without a known start time go last
+        const startTime = (s: SermonItem) =>
+          s.scheduledStartTime
+            ? Date.parse(s.scheduledStartTime)
+            : Number.MAX_SAFE_INTEGER;
+        return startTime(a) - startTime(b);
       });
 
     const previous = parsedSermons.filter((s) => s.status === "previous");
